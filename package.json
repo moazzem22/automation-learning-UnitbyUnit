@@ -18,7 +18,7 @@
     "url": "https://github.com/moazzem22/automation-learning-UnitbyUnit/issues"
   },
   "homepage": "https://github.com/moazzem22/automation-learning-UnitbyUnit#readme",
-  "dependencies": {
+  "devDependencies": {
     "@playwright/test": "^1.65.2"
   }
 }
