@@ -23,3 +23,5 @@ class BankAccount {
     this.#balance = this.#balance - amount;
 }
 }
+
+module.exports = BankAccount;
